@@ -1,0 +1,70 @@
+base_url = "https://undernet.poa.br"
+
+title = "Undernet POA"
+description = "autonomia em Porto Alegre"
+author = "arcstur"
+
+default_language = "pt"
+
+theme = "halve-z"
+
+minify_html = true
+generate_feeds = true
+generate_sitemap = true
+compile_sass = true
+build_search_index = false
+
+taxonomies = [
+    { name = "categories", feed = true },
+    { name = "tags", feed = true },
+]
+
+[markdown]
+render_emoji = false
+external_links_target_blank = true
+
+[markdown.highlighting]
+style = "class"
+error_on_missing_language = false
+theme = "one-dark-pro"
+
+[slugify]
+paths = "safe"
+taxonomies = "safe"
+anchors = "safe"
+
+[extra]
+locale = "pt_BR"
+logo = "icon-192x192.png"
+manifest = "manifest.json"
+read_time = true
+toc = true
+csp = true
+
+[extra.home]
+title = "Undernet POA"
+subtitle = "autonomia em Porto Alegre"
+glitch = true
+logo = { enabled = false, height = "100", width = "100" }
+footer = true
+
+[extra.images]
+home = "home.jpg" # https://w.wiki/RXhY
+post_list = "poa.jpg" # https://w.wiki/RXoY
+default_post = "poa.jpg" # https://w.wiki/RXoY
+categories = [
+]
+
+[extra.menu]
+posts = false
+posts_label = "Blog"
+links = [
+    { name = "Apps", url = "/apps/" },
+    { name = "Sobre", url = "/sobre/" },
+]
+
+[extra.footer]
+enabled = true
+
+[extra.social]
+email = "site@undernet.poa.br"
