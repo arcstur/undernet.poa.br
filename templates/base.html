@@ -1,0 +1,12 @@
+{% extends "halve-z/templates/base.html" %}
+
+{% block footer %}
+{% if config.extra.footer.enabled == true %}
+<section class="footer-content">
+  {% set current_year = now() | date(format="%Y") %}
+  <footer id="footer-block">
+    <p><b>©</b> {{current_year}} Undernet POA (CC BY-SA 4.0)</p>
+  </footer>
+</section>
+{% endif %}
+{% endblock footer %}

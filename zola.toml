@@ -49,9 +49,9 @@ logo = { enabled = false, height = "100", width = "100" }
 footer = true
 
 [extra.images]
-home = "home.jpg" # https://w.wiki/RXhY
-post_list = "poa.jpg" # https://w.wiki/RXoY
-default_post = "poa.jpg" # https://w.wiki/RXoY
+home = "poa.jpg" # https://w.wiki/RXoY
+post_list = "cais.jpg" # https://w.wiki/RdJy
+default_post = "cais.jpg"
 categories = [
 ]
 
