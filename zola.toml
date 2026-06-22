@@ -35,7 +35,7 @@ anchors = "safe"
 
 [extra]
 locale = "pt_BR"
-logo = "icon-192x192.png"
+logo = "icon-192x192.png" # modified https://w.wiki/RXzh
 manifest = "manifest.json"
 read_time = true
 toc = true
