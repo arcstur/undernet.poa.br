@@ -59,7 +59,7 @@ categories = [
 posts = false
 posts_label = "Blog"
 links = [
-    { name = "Apps", url = "/apps/" },
+    { name = "Ferramentas", url = "/ferramentas/" },
     { name = "Sobre", url = "/sobre/" },
 ]
 
